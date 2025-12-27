@@ -1,0 +1,15 @@
+#!/bin/bash
+# This script will be used to verify all files are created
+echo "Creating complete parking lot system..."
+echo "Total files to create: ~40"
+echo "Categories:"
+echo "- Enums: 5 files"
+echo "- Models: 7 files"  
+echo "- Strategies: 4 files"
+echo "- Services: 5 files"
+echo "- Exceptions: 4 files"
+echo "- Utilities: 2 files"
+echo "- Factory: 2 files"
+echo "- Tests: 6 files"
+echo "- Documentation: 3 files"
+echo "- Config: 2 files"

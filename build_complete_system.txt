@@ -1,0 +1,68 @@
+PARKING LOT SYSTEM - COMPLETE FILE LIST
+========================================
+
+ENUMS (5 files):
+1. VehicleType.java
+2. SpotType.java
+3. PaymentStatus.java
+4. PaymentMethod.java
+5. ReservationStatus.java
+
+MODELS (7 files):
+6. Vehicle.java
+7. ParkingSpot.java
+8. Floor.java
+9. Ticket.java
+10. Payment.java
+11. Reservation.java
+12. DisplayBoard.java
+
+STRATEGIES (4 files):
+13. ParkingStrategy.java (interface)
+14. NearestFloorStrategy.java
+15. SmallestFitStrategy.java
+16. LoadBalancingStrategy.java
+
+PAYMENT (2 files):
+17. PricingStrategy.java (interface)
+18. HourlyPricingStrategy.java
+
+SERVICES (5 files):
+19. ParkingLotService.java
+20. ReservationService.java
+21. PaymentService.java
+22. AnalyticsService.java
+23. DisplayBoardService.java
+
+MAIN (2 files):
+24. ParkingLot.java (Singleton)
+25. ParkingLotDemo.java
+
+EXCEPTIONS (4 files):
+26. ParkingLotException.java
+27. SpotNotFoundException.java
+28. ReservationException.java
+29. PaymentException.java
+
+UTILITIES (2 files):
+30. IdGenerator.java
+31. DateTimeUtil.java
+
+TESTS (6 files):
+32. ParkingLotTest.java
+33. ParkingStrategyTest.java
+34. ReservationServiceTest.java
+35. PaymentServiceTest.java
+36. ConcurrencyTest.java
+37. IntegrationTest.java
+
+DOCUMENTATION (3 files):
+38. README.md
+39. DESIGN.md
+40. API_EXAMPLES.md
+
+CONFIG (2 files):
+41. logback.xml
+42. .gitignore
+
+Total: 42 files, ~3500 lines of code
